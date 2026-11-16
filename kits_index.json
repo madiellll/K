@@ -154,5 +154,11 @@
     "name": "Drum basic",
     "url": "https://github.com/madiellll/K/releases/download/V1.0/drum_basic.zip",
     "size": "102 MB"
+  },
+    {
+    "id": "Iron Beast", 
+    "name": "Iron Beast",
+    "url": "https://github.com/madiellll/K/releases/download/V1.0/iron_beast.zip",
+    "size": "143 MB"
   }
 ]
