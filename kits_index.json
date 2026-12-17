@@ -170,7 +170,7 @@
     {
     "id": "DrumMi", 
     "name": "DrumMi",
-    "url": "https://huggingface.co/datasets/elmachyhd/drumkits/blob/main/DrumMi.zip",
+    "url": "https://huggingface.co/datasets/elmachyhd/drumkits/resolve/main/DrumMi.zip",
     "size": "8 GB"
   }
 ]
