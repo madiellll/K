@@ -166,5 +166,11 @@
     "name": "Restrains",
     "url": "https://github.com/madiellll/K/releases/download/V1.0/Restrains.zip",
     "size": "93 MB"
+  },
+    {
+    "id": "DrumMi", 
+    "name": "DrumMi",
+    "url": "https://huggingface.co/datasets/elmachyhd/drumkits/blob/main/DrumMi.zip",
+    "size": "8 GB"
   }
 ]
