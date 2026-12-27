@@ -172,11 +172,5 @@
     "name": "DrumMi",
     "url": "https://huggingface.co/datasets/elmachyhd/drumkits/resolve/main/DrumMi.zip",
     "size": "8 GB"
-  },
-    {
-    "id": "Frankensnare", 
-    "name": "Frankensnare",
-    "url": "https://github.com/madiellll/K/releases/download/V1.0/Frankensnare.zip",
-    "size": "348 MB"
   }
 ]
