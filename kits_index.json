@@ -172,5 +172,11 @@
     "name": "DrumMi",
     "url": "https://huggingface.co/datasets/elmachyhd/drumkits/resolve/main/DrumMi.zip",
     "size": "8 GB"
+  },
+    {
+    "id": "Kit Studio", 
+    "name": "Kit Studio",
+    "url": "https://github.com/madiellll/K/releases/download/V1.0/Kit.Studio.zip",
+    "size": "676 MB"
   }
 ]
