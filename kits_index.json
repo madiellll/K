@@ -168,10 +168,10 @@
     "size": "93 MB"
   },
     {
-    "id": "DrumMi", 
-    "name": "DrumMi",
+    "id": "Drum Power", 
+    "name": "Drum Power",
     "url": "https://huggingface.co/datasets/elmachyhd/drumkits/resolve/main/DrumMi.zip",
-    "size": "8 GB"
+    "size": "7 GB"
   },
     {
     "id": "Kit Studio", 
