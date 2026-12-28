@@ -178,5 +178,11 @@
     "name": "Kit Studio",
     "url": "https://github.com/madiellll/K/releases/download/V1.0/Kit.Studio.zip",
     "size": "676 MB"
+  },
+    {
+    "id": "Strike Drums", 
+    "name": "Strike Drums",
+    "url": "https://github.com/madiellll/K/releases/download/V1.0/Strike.Drums.zip",
+    "size": "228 MB"
   }
 ]
